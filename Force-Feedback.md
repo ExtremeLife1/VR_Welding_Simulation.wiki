@@ -9,3 +9,8 @@ Force Feedback이란 사용자에게 힘과 운동감을 느끼게 해주는 기
 6.  용접기는 조선소에서 가장 많이 쓰이는 FCAW 용접기로 한다.
 7.  미세한 위치 변화(1mm 내외)를 60 ~ 200FPS 정도로 감지하는 기능.
 8.  Welding Torch(용접기)가 3D Model과 3D 프린터 등으로 제작된 모형이 제공되어야 한다.
+
+관련 논문 링크:
+https://ieeexplore.ieee.org/abstract/document/7555102
+http://repository.usp.ac.fj/9654/
+
