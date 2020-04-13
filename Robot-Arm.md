@@ -8,3 +8,6 @@ Robot Arm의 종류
 - Articulated Robot
 - Parallel Robot
 - Anthropomorphic Robot
+
+[출처] https://en.wikipedia.org/wiki/Robotic_arm#cite_note-3
+
